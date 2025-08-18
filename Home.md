@@ -2,10 +2,18 @@ Welcome to the Hydra wiki! Hydra automates Star Power pathing for Clone Hero dru
 
 # For Players
 
-* How Optimal Works (coming soon)
-* How to Read Paths (coming soon)
-* Hydra User Guide (coming soon)
+### Essential Guides
+
 * [Path Notation Quick Reference](https://github.com/DragonDelgar/hydra/wiki/Path-Notation-Quick-Reference)
+* Optimal Checklist (coming soon)
+* Hydra User Guide (coming soon)
+
+### Detailed Mechanics
+* Multiplier squeeze (coming soon)
+* Frontend squeeze (coming soon)
+* Backend squeeze (coming soon)
+* Squeeze in / squeeze out (coming soon)
+* Early fill (E) (coming soon)
 
 # Technical Stuff
 
