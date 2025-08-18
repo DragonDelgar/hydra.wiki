@@ -7,7 +7,7 @@ Each number in a path corresponds to a Star Power activation.
 | Path | Meaning |
 | --- | --- |
 | `1 2 0` | Skip 1, then activate.<br>Next, skip 2, then activate.<br>Finally, skip 0 (activate right away without skipping). |
-| `0 0 0 0` | Activate without skipping for the whole song.<br>(Hydra doesn't leave out trailing 0s.) |
+| `0 0 0 0` | Activate without skipping for the whole song.<br>(Hydra will show all trailing 0s.) |
 
 ### Squeeze In / Squeeze Out (+/-)
 
