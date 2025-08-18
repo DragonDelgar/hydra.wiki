@@ -1,5 +1,3 @@
-# Path Notation Quick Reference
-
 Each number in a path corresponds to a Star Power activation.
 
 ### Skips
