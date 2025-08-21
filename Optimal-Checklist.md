@@ -6,7 +6,7 @@ Not sure what's missing from your score that ended up less than optimal? Or just
 
 You already know, but a perfect score means having 0 misses and 0 overhits.
 
-Still, if you have a non-FC that's really consistent, it'll benefit from the other items on this list. (Like if you're trying to win a versus match!)
+Still, if you have a non-FC that's really consistent, it'll benefit from the other items on this list, especially pathing and dynamics. (Like if you're trying to win a versus match!)
 
 ## 2. Optimal Path
 
