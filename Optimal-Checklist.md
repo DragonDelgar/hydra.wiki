@@ -10,7 +10,7 @@ Still, if you have a non-FC that's really consistent, it'll benefit from the oth
 
 ## 2. Optimal Path
 
-This step refers to activating at the correct spots, so that you follow the optimal path. That involves the following techniques:
+This entry refers to activating at the correct spots, so that you follow the optimal path. That involves the following techniques:
 * Skips
 * Squeeze Out / Squeeze In
 * Early Fills (E)
