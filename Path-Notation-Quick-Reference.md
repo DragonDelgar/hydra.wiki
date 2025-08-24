@@ -1,4 +1,4 @@
-Each number in a path corresponds to a Star Power activation.
+A path spells out a series of Star Power activations. Each activation has a number of skips and possibly additional symbols indicating other mechanics that need to be executed in order to follow the path's usage of Star Power.
 
 ### Skips
 
