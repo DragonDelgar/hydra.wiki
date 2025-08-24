@@ -5,7 +5,7 @@ Welcome to the Hydra wiki! Hydra automates Star Power pathing for Clone Hero dru
 ### Essential Guides
 
 * [Path Notation Quick Reference](https://github.com/DragonDelgar/hydra/wiki/Path-Notation-Quick-Reference)
-* Optimal Checklist (coming soon)
+* [Optimal Checklist](https://github.com/DragonDelgar/hydra/wiki/Optimal-Checklist)
 * Hydra User Guide (coming soon)
 
 ### Detailed Mechanics
