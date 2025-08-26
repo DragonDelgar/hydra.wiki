@@ -7,4 +7,4 @@ This list is generally ordered by impact. Still, if you have a non-FC that's rea
 ### 3. Dynamics
 ### 4. Frontend Squeezes
 ### 5. Backend Squeezes
-### 6. Multiplier Squeezes
+### [6. Multiplier Squeezes](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze)
