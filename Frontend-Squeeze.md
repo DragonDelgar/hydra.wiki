@@ -17,8 +17,6 @@ Cymbal then kick: `(activation) 8*65 + 8*50 = 920 points`
 
 The point difference ends up being `200`, which is the `4x` value of that kick note.
 
-<br>
-
 # In Hydra
 
 Scores in Hydra include all frontend squeezes.
