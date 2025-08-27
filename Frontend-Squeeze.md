@@ -1,6 +1,6 @@
 A **frontend squeeze** is a Star Power squeeze that is possible when an SP activation note is part of a chord. In a frontend squeeze, the player hits the activation note first, allowing the remaining notes in the chord to be scored in Star Power. This results in bonus points relative to the opposite outcome, where those notes are left out of Star Power.
 
-The longer the path, the more that frontend squeezes add up. Point values usually range from `200`–`720` points per activation, which makes frontend squeezes (in a song with Star Power) more impactful than multiplier squeezes and slightly less impactful than backend squeezes.
+The longer the path, the more that frontend squeezes add up. Point values usually range from `200`–`720` points per activation, which makes frontend squeezes (in a song with Star Power) more impactful than [multiplier squeezes](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze) and slightly less impactful than backend squeezes.
 
 > [!TIP]
 > Frontend squeezes are identifiable during gameplay even without any preparation, since Clone Hero signals upcoming activation notes. Habitually hitting activation notes a tiny bit early can be an easy way to tap into some bonus points by default.
