@@ -19,8 +19,6 @@ The point difference ends up being `200`, which is the `4x` value of that kick n
 
 <br>
 
-<br>
-
 # In Hydra
 
 Scores in Hydra include all frontend squeezes.
