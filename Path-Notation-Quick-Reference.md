@@ -2,6 +2,10 @@ A path spells out a series of Star Power activations. Each activation has a numb
 
 ### Skips
 
+Skip an SP activation by letting the glowing activation note go by.
+
+You can hit a different pad from the activation note and it won't be an overhit. This can be helpful if you have to skip during a complex pattern, where it'd throw you off to leave out the activation note.
+
 | Path | Meaning |
 | --- | --- |
 | `1 2 0` | Skip 1, then activate.<br>Next, skip 2, then activate.<br>Finally, skip 0 (activate right away without skipping). |
