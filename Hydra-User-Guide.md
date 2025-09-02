@@ -93,7 +93,7 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 <br>&ensp;&ensp;&ensp;&ensp;During analysis, More Paths will ignore paths with timing difficulty harder than this limit (see label 4). See [this section](https://github.com/DragonDelgar/hydra/wiki/Hydra-User-Guide#ignoring-paths-with-sqinssqoutse0s-that-are-too-hard) for more details.
 6. **Analyze button.**
 <br>&ensp;&ensp;&ensp;&ensp;Click to analyze using the current settings, creating a list of paths that you can view at any time later when revisiting this song.
-<br>&ensp;&ensp;&ensp;&ensp;If you already had path results, clicking this will fully replace the old results.
+<br>&ensp;&ensp;&ensp;&ensp;If you already had path results, re-analyzing will fully replace the old results.
 7. **Copy path string button.**
 <br>&ensp;&ensp;&ensp;&ensp;Saves the selected path and its score to clipboard.
 8. **Path details: Multiplier squeezes.**
