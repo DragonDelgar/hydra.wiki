@@ -58,27 +58,50 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 
 <img alt="Image of Hydra's main window, a song library." src="https://github.com/user-attachments/assets/bfd0bb26-c287-4762-bf74-9e90acc5d4c2" />
 
-1. Remove song folder button.
-2. Add folder button.
-3. Refresh scan button. Sets the song library to the songs found within the added song folders.
-4. Analysis view mode (difficulty/pro/2x). Created and viewed paths will be for this combo of settings. If your paths seem to missing, double check these.
-5. Search filter for the song list.
-6. Song list. Click a song to go to Song Details. In each row, the displayed path is the optimal path.
-7. Page view controls for the song list.
+1. **Remove song folder button.**
+<br>&ensp;&ensp;&ensp;&ensp;If you change song folders, be sure to finish with a song scan.
+2. **Add folder button.**
+<br>&ensp;&ensp;&ensp;&ensp;Opens a folder selection dialog. You can select a high-level folder like your Clone Hero "Songs" folder, instead of individual song folders.
+<br>&ensp;&ensp;&ensp;&ensp;If you change song folders, be sure to finish with a song scan.
+3. **Scan charts button.**
+<br>&ensp;&ensp;&ensp;&ensp;Sets the song library to the songs found within the added song folders. If the song folders haven't changed, this will say `Refresh scan`.
+<br>&ensp;&ensp;&ensp;&ensp;If you add or remove songs inside your song folders, the changes won't appear in Hydra until you refresh scan.
+4. **Analysis mode (difficulty/pro/2x).**
+<br>&ensp;&ensp;&ensp;&ensp;When you analyze a song, that analysis result is for this particular combination of options and it'll only be visible when this combination is selected.
+5. **Search filter for the song list.**
+<br>&ensp;&ensp;&ensp;&ensp;Search by Title or Artist.
+6. **Song list.**
+<br>&ensp;&ensp;&ensp;&ensp;Click a song to go to Song Details. The displayed path for each song is the optimal path, if you've analyzed it already.
+7. **Page view controls for the song list.**
 
 ## Reference Image: Song Details
 
 <img alt="Image of Hydra's song details window." src="https://github.com/user-attachments/assets/6d75da2b-5372-441f-b4ca-a35cd2777629" />
 
-1. Song information: Title, Artist, Charter, Hash (unique identifier).
-2. Optimal score and optimal path(s). Click a path to view path details on the right.
-3. More Paths ordered as score tiers decreasing from optimal. Click a path to view path details on the right. This list is customizable with the settings in this window (label 5).
-4. The hardest timing difficulty for each path. The higher the number, the more you have to push a timing window in order to hit a SqIn, SqOut, or E0. The more negative the number, the more it's like the SqIn/SqOut/E0s will hit themselves if you hit with normal timing. No number at all means that there are no timing mechanics in that path.
-5. Score range setting. More Paths consists of scores/paths that are less than optimal, but within this range. High values here will slow down analysis.
-<br>&ensp;Limit timings setting. During analysis, More Paths will ignore paths with timing difficulty harder than this limit (see label 4). See [this section](https://github.com/DragonDelgar/hydra/wiki/Hydra-User-Guide#ignoring-paths-with-sqinssqoutse0s-that-are-too-hard) for more details.
-6. Analyze button. Click to analyze using the current settings, creating a list of paths that you can view at any time later when revisiting this song. If you already had path results, clicking this will fully replace the old results.
-7. Copy path string button. Saves the path and its score to clipboard.
-8. Path details: Multiplier squeezes. Expand each one for instructions on how to hit it.
-9. Path details: Every activation in the path. The SP meter when activating, the measure number when activating, and the timing difficulty are given. Expand each one for details on how to hit it, including frontends and backends. 
-10. Path details: Leftover SP. Sometimes even top paths have leftover bars of SP at the end of the song.
-11. Path details: Score breakdown. This can be directly compared to the score breakdown in Clone Hero's results screen.
+1. **Song information.**
+<br>&ensp;&ensp;&ensp;&ensp;Title, Artist, Charter, Hash (unique identifier).
+2. **Optimal path.**
+<br>&ensp;&ensp;&ensp;&ensp;There can be multiple optimal paths, all tied for the optimal score. Click a path to view path details on the right.
+3. **More Paths list.**
+<br>&ensp;&ensp;&ensp;&ensp;Additional paths, listed as decreasing from optimal. Click a path to view path details on the right. This list is customizable (see label 5).
+4. **Path timing difficulty.**
+<br>&ensp;&ensp;&ensp;&ensp;The hardest timing difficulty for each path. The higher the number, the more you have to push a timing window in order to hit a SqIn, SqOut, or E0. The more negative the number, the more it's like the SqIn/SqOut/E0s will hit themselves if you hit with normal timing.
+<br>&ensp;&ensp;&ensp;&ensp;No number at all means that there are no timing mechanics in that path.
+5. **Score range setting.**
+<br>&ensp;&ensp;&ensp;&ensp;More Paths consists of scores/paths that are less than optimal, but within this range. High values here will slow down analysis.
+<br>**Limit timings setting.**
+<br>&ensp;&ensp;&ensp;&ensp;During analysis, More Paths will ignore paths with timing difficulty harder than this limit (see label 4). See [this section](https://github.com/DragonDelgar/hydra/wiki/Hydra-User-Guide#ignoring-paths-with-sqinssqoutse0s-that-are-too-hard) for more details.
+6. **Analyze button.**
+<br>&ensp;&ensp;&ensp;&ensp;Click to analyze using the current settings, creating a list of paths that you can view at any time later when revisiting this song.
+<br>&ensp;&ensp;&ensp;&ensp;If you already had path results, clicking this will fully replace the old results.
+7. **Copy path string button.**
+<br>&ensp;&ensp;&ensp;&ensp;Saves the selected path and its score to clipboard.
+8. **Path details: Multiplier squeezes.**
+<br>&ensp;&ensp;&ensp;&ensp;Expand each one for instructions on how to hit it.
+9. **Path details: Activations.**
+<br>&ensp;&ensp;&ensp;&ensp;Every activation in the path, in order. The SP meter when activating, the measure number when activating, and the timing difficulty are given.
+<br>&ensp;&ensp;&ensp;&ensp;Expand each one for details on how to hit it, including frontends and backends.
+10. **Path details: Leftover SP.**
+<br>&ensp;&ensp;&ensp;&ensp;Sometimes even top paths have leftover bars of SP at the end of the song.
+11. **Path details: Score breakdown.**
+<br>&ensp;&ensp;&ensp;&ensp;This can be directly compared to the score breakdown in Clone Hero's results screen.
