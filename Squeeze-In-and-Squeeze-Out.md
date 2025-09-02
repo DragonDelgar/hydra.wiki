@@ -14,7 +14,7 @@ To SqOut, at least one note has to be hit late, so that active SP runs out and _
 
 # In Hydra
 
-In Hydra's path notation, `+` indicates a SqIn and `-` indicates a SqOut, at the end of the activation that the symbol is attached to.
+In Hydra's [path notation](https://github.com/DragonDelgar/hydra/wiki/Path-Notation-Quick-Reference), `+` indicates a SqIn and `-` indicates a SqOut, at the end of the activation that the symbol is attached to.
 
 If an activation has a SqIn or SqOut, it'll be described in that activation's details.
 
