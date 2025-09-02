@@ -56,7 +56,7 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 
 ## Reference Image: Main Window (Library)
 
-<img width="1266" height="746" alt="image" src="https://github.com/user-attachments/assets/bfd0bb26-c287-4762-bf74-9e90acc5d4c2" />
+<img alt="Image of Hydra's main window, a song library." src="https://github.com/user-attachments/assets/bfd0bb26-c287-4762-bf74-9e90acc5d4c2" />
 
 1. Remove song folder button.
 2. Add folder button.
@@ -68,7 +68,7 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 
 ## Reference Image: Song Details
 
-<img width="1265" height="746" alt="image" src="https://github.com/user-attachments/assets/6d75da2b-5372-441f-b4ca-a35cd2777629" />
+<img alt="Image of Hydra's song details window." src="https://github.com/user-attachments/assets/6d75da2b-5372-441f-b4ca-a35cd2777629" />
 
 1. Song information: Title, Artist, Charter, Hash (unique identifier).
 2. Optimal score and optimal path(s). Click a path to view path details on the right.
