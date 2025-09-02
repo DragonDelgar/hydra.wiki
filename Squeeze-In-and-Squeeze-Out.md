@@ -1,4 +1,4 @@
-**Squeeze in** (SqIn) and **squeeze out** (SqOut) are pathing mechanics that happen when active Star Power ends right on an SP phrase's final note. By adjusting the hit timing of the SP-granting note, the player can control whether active SP chains or not.
+**Squeeze in** (SqIn) and **squeeze out** (SqOut) are pathing mechanics that happen when active Star Power ends right on an SP phrase's final note. By adjusting the hit timing of the SP-granting note, the player can control whether active SP extends by 1 bar (SqIn) or runs out before gaining 1 bar (SqOut).
 
 In paths, if an activation has a SqIn on it, hitting it is required, otherwise you've done the SqOut instead and that is a different path. And vice versa.
 
@@ -30,8 +30,12 @@ Note that when a SqIn timing is expressed as a difficulty, such as next to an ac
 
 # Details
 
-SqIns are similar to backend squeezes: The best way to hit them is to activate SP late, then hit the SqIn chord early.
+If another SP phrase comes along while you're in active Star Power, and you hit it, that bar of SP immediately goes into your active SP, which you might call chaining or extending SP. In some cases, though, this SP phrase might come right when your active SP is running out, in which case you can actually _control_ whether the SP chains or not by hitting that SP phrase early or late.
 
-Since SqOuts are the opposite, it can be hard to leave out _only_ one SqOut note while still hitting as many backends as possible. And activating a bit late, which is normally a good habit for hitting backends, will make SqOuts harder.
+**A skip with a minus on it** means squeeze out: This can be achieved by activating early (so your SP ends earlier), or hitting the last note in the SP phrase late. Or both.
 
-SqIn/SqOuts are the main source of timing difficulty: the millisecond values in Hydra that indicate just how early or late the SqIn/SqOut note has to be hit. A value of `0.0ms` is perfectly 50/50, where hitting early results in a SqIn and hitting late results in a SqOut. But a lot of SqIn/Out timings are positive due to charting conventions, meaning that hitting a bit late will still be a SqIn and only hitting _really_ late will be a SqOut.
+**A skip with a plus on it** means squeeze in: This can be achieved by activating late (so your SP ends later), or hitting the last note in the SP phrase early. Or both.
+
+Hitting a SqIn is just like hitting a backend squeeze. Since SqOuts are the opposite, if the SqOut chord is more than 1 note there is the added challenge of leaving out _only_ one SqOut note—the least valuable one—while still hitting the rest of that chord inside SP.
+
+SqIn/SqOuts are the main source of timing difficulty: the millisecond values in Hydra that indicate just how early or late the SqIn/SqOut note has to be hit. A value of `0.0ms` is perfectly 50/50, where hitting early results in a SqIn and hitting late results in a SqOut. But a lot of SqIn/SqOut timings are positive due to charting conventions, meaning that hitting a bit late will still be a SqIn and only hitting _really_ late will be a SqOut.
