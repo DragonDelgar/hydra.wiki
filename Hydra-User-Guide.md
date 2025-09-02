@@ -75,7 +75,7 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 3. More Paths ordered as score tiers decreasing from optimal. Click a path to view path details on the right. This list is customizable with the settings in this window (label 5).
 4. The hardest timing difficulty for each path. The higher the number, the more you have to push a timing window in order to hit a SqIn, SqOut, or E0. The more negative the number, the more it's like the SqIn/SqOut/E0s will hit themselves if you hit with normal timing. No number at all means that there are no timing mechanics in that path.
 5. Score range setting. More Paths consists of scores/paths that are less than optimal, but within this range. High values here will slow down analysis.
-<br>&ensp;Limit timings setting. During analysis, More Paths will ignore paths with timing difficulty harder than this limit (see label 4). See [this section](https://github.com/DragonDelgar/hydra/wiki/Hydra-User-Guide/_edit#ignoring-paths-with-sqinssqoutse0s-that-are-too-hard) for more details.
+<br>&ensp;Limit timings setting. During analysis, More Paths will ignore paths with timing difficulty harder than this limit (see label 4). See [this section](https://github.com/DragonDelgar/hydra/wiki/Hydra-User-Guide#ignoring-paths-with-sqinssqoutse0s-that-are-too-hard) for more details.
 6. Analyze button. Click to analyze using the current settings, creating a list of paths that you can view at any time later when revisiting this song. If you already had path results, clicking this will fully replace the old results.
 7. Copy path string button. Saves the path and its score to clipboard.
 8. Path details: Multiplier squeezes. Expand each one for instructions on how to hit it.
