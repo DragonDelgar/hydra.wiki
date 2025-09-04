@@ -15,7 +15,7 @@ E timings tend to be biased towards not appearing, requiring significantly early
 
 <img width="500" height="300" align="right" alt="A screenshot of the end of a Star Power phrase encountered in Clone Hero." src="https://github.com/user-attachments/assets/326984ee-632c-4807-9b63-49df0b5da6d0" />
 
-E fills are difficult to identify on the fly, but imagine that with this image's SP phrase, we're about to begin doing an `E4`.
+E fills are difficult to see coming; this example image is really just any SP phrase. The important thing is that this is the 2nd bar of SP, so right after gaining this SP is the small window where E fills occur. For this example let's say we're about to begin doing an `E4`.
 
 When we gain this SP, we're at the 50% meter needed for fills to start appearing. If one appears really soon (usually within 2 measures), that was the E fill and we know to skip it and also the next 3 fills.
 
