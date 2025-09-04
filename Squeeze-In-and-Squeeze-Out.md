@@ -18,7 +18,8 @@ In Hydra's [path notation](https://github.com/DragonDelgar/hydra/wiki/Path-Notat
 
 If an activation has a SqIn or SqOut, it'll be described in that activation's details.
 
-Note that when a SqIn timing is expressed as a difficulty, such as next to an activation or path, the sign is flipped for the consistency of negative = easy and positive = hard. When viewing the SqIn's description (highlighted in this image), the non-flipped timing is given, which you can compare to the millisecond value given by Clone Hero's note accuracy window.
+> [!NOTE]
+> When a SqIn timing is expressed as a difficulty, such as next to an activation or path, the sign is flipped for the consistency of negative = easy and positive = hard. When viewing the SqIn's description (highlighted in this image), the non-flipped timing is given, which you can compare to the millisecond value given by Clone Hero's note accuracy window.
 
 <details>
 
