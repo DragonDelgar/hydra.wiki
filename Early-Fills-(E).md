@@ -35,9 +35,9 @@ On the other hand, if this was an `E0`, we would want to definitely hit the Kick
 
 # In Hydra
 
-In notation, if a fill is an E fill, the relevant skip number will include it but also have an `E` prefix.
+In Hydra's path notation, the namesake E appears as a prefix on any activation that has an E fill. For `E0` the early fill _is_ the activation, whereas for other E numbers the early fill is the first counted skip.
 
-Similarly to SqIn/SqOuts, `E0`s have a timing requirement in milliseconds for the note that they happen at, and Hydra uses this to express difficulty. So if a path has a millisecond value, it might come from an `E0`. E numbers greater than 0 don't use their timings to express difficulty, since forcing those early fills to appear is optional.
+Similarly to SqIn/SqOuts, `E0` has a timing requirement in milliseconds for the note that it happens at, and Hydra uses this to express difficulty. So if a path has a millisecond value, it might come from an `E0`. E numbers greater than 0 don't use their timings to express difficulty, since forcing those early fills to appear is optional.
 
 > [!NOTE]
 > When an E timing is expressed as a difficulty, such as next to an activation or path, the sign is flipped for the consistency of negative = easy and positive = hard. When viewing the E's description (highlighted in this image), the non-flipped timing is given, which you can compare to the millisecond value given by Clone Hero's note accuracy window.
