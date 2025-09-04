@@ -39,7 +39,8 @@ In notation, if a fill is an E fill, the relevant skip number will include it bu
 
 Similarly to SqIn/SqOuts, `E0`s have a timing requirement in milliseconds for the note that they happen at, and Hydra uses this to express difficulty. So if a path has a millisecond value, it might come from an `E0`. E numbers greater than 0 don't use their timings to express difficulty, since forcing those early fills to appear is optional.
 
-Note that when an E timing is expressed as a difficulty, such as next to an activation or path, the sign is flipped for the consistency of negative = easy and positive = hard. When viewing the E's description (highlighted in this image), the non-flipped timing is given, which you can compare to the millisecond value given by Clone Hero's note accuracy window.
+> [!NOTE]
+> When an E timing is expressed as a difficulty, such as next to an activation or path, the sign is flipped for the consistency of negative = easy and positive = hard. When viewing the E's description (highlighted in this image), the non-flipped timing is given, which you can compare to the millisecond value given by Clone Hero's note accuracy window.
 
 <details>
 
@@ -51,7 +52,7 @@ Note that when an E timing is expressed as a difficulty, such as next to an acti
 
 # Details
 
-When you gain your second bar of SP, the game makes sure that even though you can activate SP now, if an activation is already coming up (in the next measure or two), it won't suddenly appear and surprise you. One quirk of the Clone Hero engine, though, is that this timing condition is based not on the charted positions of notes, but on real time.
+When you gain your second bar of SP, the game makes sure that even though you can activate SP now, if an activation is already coming up (in the next measure or two), it won't suddenly appear and surprise you. This timing condition is based not on the charted positions of notes, but on real time.
 
 So in some charts, when the spacing is just right, whether you hit that second bar of SP early or late can control whether an activation appears or not. For paths where this happens, the number of skips on that activation is no longer fixed—it can be off by the 1 fill that either appeared or didn't. Whether it appears by default or not depends on both the exact timing in the chart and your typical note accuracy.
 
