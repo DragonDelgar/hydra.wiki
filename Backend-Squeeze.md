@@ -37,7 +37,7 @@ Scores in Hydra include backend squeezes up to `3 ms`, essentially erring on the
 Backends are listed in a table in each activation's details. Backends that are SqOuts are noted, as well as uncounted backends.
 
 > [!NOTE]
-> The timings in the backend table are relative to the end of SP. To turn it into the hit timing that you need to be earlier than, flip the sign.
+> The timings in the backend table are relative to the end of SP. To turn it into the hit timing that you need to be earlier than, flip the sign (change negative to positive and vice versa).
 
 <details>
 
