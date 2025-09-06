@@ -85,7 +85,7 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 3. **More Paths list.**
 <br>&ensp;&ensp;&ensp;&ensp;Additional paths, listed as decreasing from optimal. Click a path to view path details on the right. This list is customizable (see label 5).
 4. **Path timing difficulty.**
-<br>&ensp;&ensp;&ensp;&ensp;The hardest timing difficulty for each path. The higher the number, the more you have to push a timing window in order to hit a SqIn, SqOut, or E0. The more negative the number, the more it's like the SqIn/SqOut/E0s will hit themselves if you hit with normal timing.
+<br>&ensp;&ensp;&ensp;&ensp;The hardest timing difficulty for each path. The higher the number, the more you have to push a timing window in order to hit a [SqIn, SqOut](https://github.com/DragonDelgar/hydra/wiki/Squeeze-In-and-Squeeze-Out), or [`E0`](https://github.com/DragonDelgar/hydra/wiki/Early-Fills-(E)). The more negative the number, the more it's like the SqIn/SqOut/E0s will hit themselves if you hit with normal timing.
 <br>&ensp;&ensp;&ensp;&ensp;No number at all means that there are no timing mechanics in that path.
 5. **Score range setting.**
 <br>&ensp;&ensp;&ensp;&ensp;More Paths consists of scores/paths that are less than optimal, but within this range. High values here will slow down analysis.
@@ -97,10 +97,10 @@ Paths that have no timing difficulty at all (because they don't have SqIns/SqOut
 7. **Copy path string button.**
 <br>&ensp;&ensp;&ensp;&ensp;Saves the selected path and its score to clipboard.
 8. **Path details: Multiplier squeezes.**
-<br>&ensp;&ensp;&ensp;&ensp;Expand each one for instructions on how to hit it.
+<br>&ensp;&ensp;&ensp;&ensp;[Mult squeezes](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze), if present. Expand each one for instructions on how to hit it.
 9. **Path details: Activations.**
 <br>&ensp;&ensp;&ensp;&ensp;Every activation in the path, in order. The SP meter when activating, the measure number when activating, and the timing difficulty are given.
-<br>&ensp;&ensp;&ensp;&ensp;Expand each one for details on how to hit it, including frontends and backends.
+<br>&ensp;&ensp;&ensp;&ensp;Expand each one for details on how to hit it, including [frontends](https://github.com/DragonDelgar/hydra/wiki/Frontend-Squeeze) and [backends](https://github.com/DragonDelgar/hydra/wiki/Backend-Squeeze).
 10. **Path details: Leftover SP.**
 <br>&ensp;&ensp;&ensp;&ensp;Sometimes even top paths have leftover bars of SP at the end of the song.
 11. **Path details: Score breakdown.**
