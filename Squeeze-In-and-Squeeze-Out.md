@@ -6,7 +6,7 @@ In paths, if an activation has a SqIn on it, hitting it is required, otherwise y
 
 <img width="500" height="300" align="right" alt="A screenshot of a SqIn/SqOut opportunity encountered in Clone Hero." src="https://github.com/user-attachments/assets/ff274a21-59f1-4bf8-8c88-a452f0ed0aa5" />
 
-In this picture, SP is about to end on the Kick-Yellow-Green chord. However, that chord is also an SP phrase, which means it's a SqIn/SqOut opportunity.
+In this picture, SP is about to end on the `Kick + Yellow + Green` chord. However, that chord is also an SP phrase, which means it's a SqIn/SqOut opportunity.
 
 To SqIn, all three notes have to be hit early, causing active SP to extend by one bar.
 
