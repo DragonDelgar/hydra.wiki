@@ -1,4 +1,4 @@
-Not sure what's missing from your score that ended up less than optimal? Check this list of scoring mechanics.
+Not sure what's missing from your score that ended up less than optimal? Or maybe just want to know what to prioritize? Check this list of scoring mechanics.
 
 These are ordered by overall impact, but only in general.
 
@@ -38,5 +38,7 @@ When it's time to go for each and every backend, use Hydra to double check what 
 ## 6. Multiplier Squeezes
 
 When building combo at the beginning of the song, multiplier squeezes may be present. Unfortunately, they're pretty hard to identify as you're playing. Check Hydra's details for them.
+
+The dastardly `+15`s are these.
 
 [Check out the full page on mult squeezes.](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze)
