@@ -7,7 +7,7 @@ The difficulty of a backend squeeze depends on how early or late the note is rel
 >
 > Therefore, finding and hitting one of these **extended backends** in addition to all of the other scoring mechanics can cause you to exceed your path's listed score. This can even result in "above optimal" scores.
 
-The longer the path, the more that backend squeezes add up. Point values usually range from `200`–`1240` points per activation, which makes backend squeezes (in a song with Star Power) a lot more impactful than [multiplier squeezes](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze) and slightly more impactful than frontend squeezes.
+The longer the path, the more that backend squeezes add up. Point values usually range from `200`–`1240` points per activation, which makes backend squeezes (in a song with Star Power) a lot more impactful than [multiplier squeezes](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze) and slightly more impactful than [frontend squeezes](https://github.com/DragonDelgar/hydra/wiki/Frontend-Squeeze).
 
 > [!TIP]
 > Habitually hitting activation notes a bit late makes SP end a bit later, which can help make backend squeezes more likely even when you're not "going for them" near the end of SP.
@@ -32,7 +32,7 @@ Math aside, the later the backend squeeze is, the more you need a late activatio
 
 # In Hydra
 
-Scores in Hydra include backend squeezes up to `3 ms`, essentially erring on the side of caution when it comes to late backends that may or may not be possible.
+Scores in Hydra include backend squeezes up to `3 ms`, erring on the side of caution when it comes to late backends that may or may not be possible.
 
 Backends are listed in a table in each activation's details. Backends that are SqOuts are noted, as well as uncounted backends.
 
@@ -53,6 +53,6 @@ The point difference of a backend squeeze is the `4x` value of the notes that we
 
 The later you hit the activation note in the name of hitting backends, the harder that activation's frontend squeeze becomes.
 
-SqIn/SqOuts are when a backend also grants SP. Hitting a SqIn is the same as backend squeezing that SP gain, but for a SqOut you need to leave one of the notes out of active SP, ideally the lowest-valued one.
+[SqIn/SqOuts](https://github.com/DragonDelgar/hydra/wiki/Squeeze-In-and-Squeeze-Out) are when a backend also grants SP. Hitting a SqIn is the same as backend squeezing that SP gain, but for a SqOut you need to leave one of the notes out of active SP, ideally the lowest-valued one.
 
 The activation timing that adds to your backend timing is affected by tempo changes. For example, if you activate `30 ms` late, and then the tempo doubles, SP will end `15 ms` late.
