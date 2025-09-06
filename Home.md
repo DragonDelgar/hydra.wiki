@@ -11,7 +11,7 @@ Welcome to the Hydra wiki! Hydra automates Star Power pathing for Clone Hero dru
 ### Detailed Mechanics
 * [Multiplier squeeze](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze)
 * [Frontend squeeze](https://github.com/DragonDelgar/hydra/wiki/Frontend-Squeeze)
-* Backend squeeze (coming soon)
+* [Backend squeeze](https://github.com/DragonDelgar/hydra/wiki/Backend-Squeeze)
 * [Squeeze in / squeeze out](https://github.com/DragonDelgar/hydra/wiki/Squeeze-In-and-Squeeze-Out)
 * [Early fill (E)](https://github.com/DragonDelgar/hydra/wiki/Early-Fills-(E))
 
