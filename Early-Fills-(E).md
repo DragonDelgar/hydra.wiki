@@ -22,7 +22,7 @@ When we gain this SP, we're at the 50% meter needed for fills to start appearing
 If a fill noticeably didn't appear in the next 2-ish measures, then there are a couple of ways to think about it depending on which feels easier:
 * The fill didn't appear, but that's still skip 1 out of 4.
 * The fill didn't appear, so there will be 3 skips instead of 4.
-* Or, maybe we've memorized / got muscle memory for the activation fill, so we don't have to count how many fills to skip at all—we just know when in the song to activate.
+* Or, maybe we've memorized / got muscle memory for the fill where SP is eventually activated, so we don't have to count how many fills to skip at all—we just know when in the song to activate.
 
 If we replay this path and notice the E fill sometimes appears and sometimes doesn't, we'd want to consider hitting the Kick-Yellow-Green chord early or late, just so that it becomes consistent and we don't have to do the above logic every single time.
 
