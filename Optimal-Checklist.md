@@ -34,7 +34,7 @@ Activate late, and then when SP is about to run out, hit notes early.
 When it's time to go for each and every backend, use Hydra to double check what the specific squeeze notes are.
 
 > [!IMPORTANT]
-> If your path has a SqOut, backends *after* that SqOut chord are not counted as backend squeezes because they are also squeezed out. However, if the SqOut chord itself has more than 1 note, the optimal way to hit it is to squeeze out only one of the notes (the least valuable one); the rest can still be backend squeezes if they're hit earlier, thanks to the timing window.
+> If your path has a SqOut, backends *after* that SqOut chord are not counted as backend squeezes because they are also squeezed out. However, if the SqOut chord *itself* has more than 1 note, the optimal way to hit it is to squeeze out only one of the notes (the least valuable one); the rest can still be backend squeezes if they're hit earlier, thanks to the timing window.
 
 [Check out the full page on backends.](https://github.com/DragonDelgar/hydra/wiki/Backend-Squeeze)
 
