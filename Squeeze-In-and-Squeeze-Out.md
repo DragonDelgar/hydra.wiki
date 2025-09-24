@@ -35,8 +35,9 @@ If another SP phrase comes along while you're in active Star Power, and you hit 
 
 **A skip with a minus on it** means squeeze out: This can be achieved by activating early (so your SP ends earlier), or hitting the last note in the SP phrase late. Or both.
 
-**A skip with a plus on it** means squeeze in: This can be achieved by activating late (so your SP ends later), or hitting the last note in the SP phrase early. Or both.
+**A skip with a plus on it** means squeeze in: This can be achieved by activating late (so your SP ends later), or hitting the last note in the SP phrase early. Or both. Hitting a SqIn is just like hitting a backend squeeze.
 
-Hitting a SqIn is just like hitting a backend squeeze. Since SqOuts are the opposite, if the SqOut chord is more than 1 note there is the added challenge of leaving out _only_ one SqOut note—the least valuable one—while still hitting the rest of that chord inside SP.
+> [!NOTE]
+> For optimal scores, if a SqOut chord is more than 1 note then there is the added challenge of leaving out _only_ one SqOut note—the least valuable one—while still hitting the rest of that chord inside SP.
 
-SqIn/SqOuts are the main source of timing difficulty: the millisecond values in Hydra that indicate just how early or late the SqIn/SqOut note has to be hit. A value of `0.0ms` is perfectly 50/50, where hitting early results in a SqIn and hitting late results in a SqOut. But a lot of SqIn/SqOut timings are positive due to charting conventions, meaning that hitting a bit late will still be a SqIn and only hitting _really_ late will be a SqOut.
+SqIn/SqOuts are the main source of timing difficulty: the millisecond values in Hydra that indicate just how early or late the SqIn/SqOut note has to be hit. A value of `0.0ms` is perfectly 50/50, where hitting early results in a SqIn and hitting late results in a SqOut. But a lot of SqIn/SqOut timings are positive due to charting conventions: in this case, hitting a bit late will still be a SqIn and only hitting _really_ late will be a SqOut.
