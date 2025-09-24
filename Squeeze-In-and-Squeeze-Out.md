@@ -35,7 +35,7 @@ If another SP phrase comes along while you're in active Star Power, and you hit 
 
 **A skip with a minus on it** means squeeze out: This can be achieved by activating early (so your SP ends earlier), or hitting the last note in the SP phrase late. Or both.
 
-**A skip with a plus on it** means squeeze in: This can be achieved by activating late (so your SP ends later), or hitting the last note in the SP phrase early. Or both. Hitting a SqIn is just like hitting a backend squeeze.
+**A skip with a plus on it** means squeeze in: This can be achieved by activating late (so your SP ends later), or hitting the last note in the SP phrase early. Or both. Hitting a SqIn is just like hitting a [backend squeeze](https://github.com/DragonDelgar/hydra/wiki/Backend-Squeeze).
 
 > [!NOTE]
 > For optimal scores, if a SqOut chord is more than 1 note then there is the added challenge of leaving out _only_ one SqOut note—the least valuable one—while still hitting the rest of that chord inside SP.
