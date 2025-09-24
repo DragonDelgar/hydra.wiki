@@ -33,6 +33,11 @@ Activate late, and then when SP is about to run out, hit notes early.
 
 When it's time to go for each and every backend, use Hydra to double check what the specific squeeze notes are.
 
+> [!IMPORTANT]
+> If your path has a SqOut, backends *after* that SqOut chord are not counted as backend squeezes because they are also squeezed out. However, if the SqOut chord *itself* has more than 1 note, for optimal you must squeeze out only 1 note (the least valuable one); you can still hit the rest as backend squeezes thanks to the timing window.
+>
+> For example, if your SqOut chord is `[Kick - Green Cymbal]`, for optimal you'd need to hit Green Cymbal early (in SP, a backend squeeze) and then the Kick late (outside SP, secures the SqOut).
+
 [Check out the full page on backends.](https://github.com/DragonDelgar/hydra/wiki/Backend-Squeeze)
 
 ## 6. Multiplier Squeezes
