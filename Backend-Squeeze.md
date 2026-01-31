@@ -58,4 +58,4 @@ The later you hit the activation note in the name of hitting backends, the harde
 > [!IMPORTANT]
 > Backends *after* a SqOut chord are not counted as backend squeezes because they are also squeezed out. However, if the SqOut chord *itself* has more than 1 note, the optimal way to hit it is to squeeze out only one of the notes (the least valuable one); the rest can still be backend squeezes if they're hit earlier, thanks to the timing window.
 
-The activation timing that adds to your backend timing is affected by tempo changes. For example, if you activate `30 ms` late, and then the tempo doubles, SP will end `15 ms` late.
+The activation timing that adds to your backend timing is affected by tempo and time signature changes. For example, if you activate `30 ms` late, and then the tempo doubles, SP will end `15 ms` late.
