@@ -47,7 +47,43 @@ Backends are listed in a table in each activation's details. Backends that are S
 
 </details>
 
-# Details
+# Double Offsetting (wip)
+
+Hitting an activation note late will make that Star Power usage end slightly late—which makes its backends slightly easier to get. This means that whether you get a backend or not depends on not just the backend note's hit timing, but also the activation's hit timing.
+
+Therefore, the best way to hit backend squeezes is to activate late and hit the backend early, since those two offsets add up. I don't know if this very specific detail has a name, so I'm calling it double offsetting.
+
+### Complete formula (wip)
+
+Activating SP early or late adjusts the backends' ms values by a corresponding amount. So to check with numbers whether you hit a backend, you'd check whether this expression is true:
+
+`(backend_ms_value - activation_hit_timing) + backend_hit_timing < 0`
+
+But to make things simpler, with the backend value as a static number to hit, this arrangement is nicer:
+
+`activation_hit_timing - backend_hit_timing > backend_ms_value`
+
+For example, if a backend is `100 ms`, then you know that to hit it your activation/backend timings need to be something like `+50/-50`, which agrees with our intuition to activate late and hit the backend early. This math also shows how if one offset doesn't quite make it, the other offset can compensate, like hitting the squeeze with `+30/-70` (although that `-70` is way harder).
+
+There's one further complication, which is that delaying Star Power activation by X milliseconds technically doesn't delay the end of Star Power by X milliseconds. Star Power duration works in measures, so to determine the correct impact of the activation timing, we have to convert that timing to measures at the moment of activation, and then convert that tiny sliver of a measure back into milliseconds at the moment where SP runs out.
+
+Converting back and forth like that is doable using the time signatures and BPMs at those points in time. Skipping ahead to the final formula:
+
+`activation_hit_timing * (activation_bpm/backend_bpm) * (backend_timesig/activation_timesig) - backend_hit_timing > backend_ms_value`
+
+The unit conversions work with time signatures as beats-per-measure values, but you'll get the same result if you abuse notation and just use them like they're fractions.
+
+Example: You're trying to hit a `100 ms` backend. The whole song is a constant 130 BPM, but between your SP activation and the backend, the time signature changes from 4/4 to 3/4.
+
+`activation_hit_timing * (130/130) * (0.75/1.0) - backend_hit_timing > 100 ms`
+
+Now we can see that the time signature change has basically put a scaling factor on the activation offset:
+
+`activation_hit_timing * 0.75 - backend_hit_timing > 100 ms`
+
+(To do: add diagrams? Separate page?? Oof)
+
+# Other Details
 
 The point difference of a backend squeeze is the `4x` value of the notes that were squeezed, i.e. increments of `200` or `260`.
 
