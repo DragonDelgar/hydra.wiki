@@ -1,4 +1,4 @@
-**Early fills**, also known as **calibration fills** or **E fills**, are activation fills that occur at just the right time after the player gets a second bar of Star Power; if that bar of SP is gained early, the fill will appear, and if the SP is gained late, the fill won't appear.
+**Early fills**, also known as **calibration fills** or simply **E**, are activation fills that occur at just the right time after the player gets a second bar of Star Power; if that bar of SP is gained early, the fill will appear, and if the SP is gained late, the fill won't appear.
 
 When the E fill is also the fill that the path wants to activate on, that activation will be called `E0` in the path. As in: make the early fill appear, and then activate on it immediately.
 
