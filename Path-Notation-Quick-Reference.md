@@ -1,5 +1,13 @@
 A path spells out how to activate Star Power throughout the song. Each activation has a number of skips and possibly additional symbols that need to be followed in order to stay on the path.
 
+## Mult Squeezes
+
+The indicated combo multiplier (2x, 3x, or 4x) at the beginning of the song can squeeze a small amount of points because it happens on a multi-note chord and you can control which note gets hit on the higher multiplier.
+
+For example, many mult squeezes are on a regular note and a cymbal happening simultaneously. The cymbal is worth more, so you'd hit the regular note first, and then the cymbal. This is worth slightly more than the other order (+15 points).
+
+[Check out the full page on mult squeezes.](https://github.com/DragonDelgar/hydra/wiki/Multiplier-Squeeze)
+
 ## Skips
 
 Skip an SP activation by letting the glowing activation note go by.
